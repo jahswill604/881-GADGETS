@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass {
+    @apply backdrop-blur-md bg-white/70 border border-white/20 shadow-sm;
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-md bg-black/70 border border-white/10 shadow-sm;
+  }
+}
+
+body {
+  background: #F5F7FA;
+  color: #1A1A1A;
+}
