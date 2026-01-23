@@ -1,6 +1,5 @@
-import { Container } from "@/components/ui/Container";
 import { Link } from "react-router-dom";
-import { Star, ArrowRight, ShoppingCart } from "lucide-react";
+import { Star, ArrowRight } from "lucide-react";
 
 interface ProductCardProps {
     id: string;

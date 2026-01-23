@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Container } from "@/components/ui/Container";
-import { Mail, Phone, MapPin, Instagram, Twitter, Facebook, ArrowUpRight } from "lucide-react";
+import { Phone, MapPin, Instagram, Twitter, Facebook, ArrowUpRight } from "lucide-react";
 import { CONTACT_INFO } from "@/lib/constants";
 
 export const Footer = () => {
