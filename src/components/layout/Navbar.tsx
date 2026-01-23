@@ -30,7 +30,7 @@ export const Navbar = () => {
             "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
             isScrolled || location.pathname !== "/"
                 ? "bg-white border-b border-slate-100 py-3 shadow-sm"
-                : "bg-slate-900/40 backdrop-blur-md py-5"
+                : "bg-slate-900 md:bg-slate-900/40 md:backdrop-blur-md py-5"
         )}>
             <Container>
                 <div className="flex items-center justify-between">
